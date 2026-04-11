@@ -42,13 +42,6 @@ The bench asks live questions, adapts to your memorial, and evaluates your perfo
 
 ---
 
-## GitHub Stats
-
-![Pushkar's GitHub stats](https://github-readme-stats.vercel.app/api?username=xRajbhogx&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xRajbhogx&layout=compact&theme=tokyonight)
-
----
-
 ## Let's Connect
 
 [LinkedIn](https://www.linkedin.com/in/pushkarshukla76) · [Twitter/X](https://x.com/pushkar_7866) · pushkar2315@protonmail.com
