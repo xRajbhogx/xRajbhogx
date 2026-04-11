@@ -1,73 +1,58 @@
-# Hi 👋, I'm Pushkar Shukla
+# Hey, I'm Pushkar Shukla 👋
 
-### 🚀 Mobile App Developer | ReacNative | Expo
+**Mobile App Developer · React Native · AI Products**
 
-I'm a Computer Science student passionate about building real-world apps and solve problems.  
-I enjoy turning ideas into useful digital products and continuously improving my skills.
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 CS Student at IP University, Delhi  
-- 📱 Learning **React Native**  
-- 🐍 Skilled in **Building Full Stack apps with ReactNative**  
-- 🔐 Interested in **Solving Real World Problems**  
-- 🎥 Exploring content creation & build in public
-- 🚀 Currently building productivity and utility apps
+CS student at IP University, Delhi — building real apps that solve real problems.
+Currently shipping productivity tools and AI-powered products.
 
 ---
 
-## 🛠️ Tech Stack
+## About Me
 
-**Languages**
-- Typescript
-- JavaScript
-- Python
-- PostgresSQL
-
-**Mobile**
-- React Native
-- Expo
-- Streamlit
-
-**Tools**
-- Git & GitHub
-- Appwrite
-- Supabase
+- 📱 Building full-stack mobile apps with **React Native + Expo**
+- 🤖 Developing **Vaad AI** — an AI-powered moot court practice platform
+- 🛠️ Comfortable across the full stack: mobile, backend, databases, and AI integration
+- 🎓 CS @ IP University, Delhi
+- 🚀 Building in public — turning ideas into shipped products
 
 ---
 
-## 🔥 Featured Projects
+## Tech Stack
 
-### 📌 Actio – Productivity To-Do App
-A smart task management app with reminders and productivity features.  
-**Tech:** React Native, Expo  
-👉 Repo: [https://github.com/xRajbhogx/Actio_v1]  
-👉 Demo: [Add Link]
+**Languages** · TypeScript · JavaScript · Python · PostgreSQL
+
+**Mobile** · React Native · Expo
+
+**Backend & Tools** · Supabase · Appwrite · Git & GitHub · Streamlit
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
+
+### Actio — Smart To-Do App
+A productivity app with reminders and smart task management.  
+**Stack:** React Native, Expo, Appwrite  
+
+
+### Vaad AI — AI Moot Court Simulator
+An AI-powered platform that simulates oral argument sessions for law students.  
+The bench asks live questions, adapts to your memorial, and evaluates your performance.  
+**Stack:** React Native, Expo, Clerk Auth,  Supabase,PostgreSQL(with RLS) AI/LLM integration, RAG
+*In development*
+
+---
+
+## GitHub Stats
 
 ![Pushkar's GitHub stats](https://github-readme-stats.vercel.app/api?username=xRajbhogx&show_icons=true&theme=tokyonight)
-
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=xRajbhogx&layout=compact&theme=tokyonight)
 
 ---
 
-## 🌐 Connect With Me
+## Let's Connect
 
-- LinkedIn: [https://www.linkedin.com/in/pushkarshukla76]
-- Twitter/X: [https://x.com/pushkar_7866]
-- Email: pushkar2315@protonmail.com
+[LinkedIn](https://www.linkedin.com/in/pushkarshukla76) · [Twitter/X](https://x.com/pushkar_7866) · pushkar2315@protonmail.com
 
 ---
 
-## ⚡ Fun Fact
-
-I love building apps that solve real-life problems and learning how systems can be secured or hacked (ethically 😉).
-
----
-
-⭐️ From [Pushkar](https://github.com/xRajbhogx)
+*Open to freelance projects — mobile apps, AI integrations, full-stack builds.*
