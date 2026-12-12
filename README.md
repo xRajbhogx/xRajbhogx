@@ -1,23 +1,21 @@
-<h1><i>Hello, I'm Pushkar Shukla</i></h1>
+# Hi, I'm Pushkar
 
 [![X](https://img.shields.io/badge/@pushkar__7866-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/pushkar_7866)
 [![GitHub](https://img.shields.io/badge/@xRajbhogx-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/xRajbhogx)
 [![LinkedIn](https://img.shields.io/badge/@pushkarshukla76-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pushkarshukla76)
 [![Location](https://img.shields.io/badge/New%20Delhi,%20India-555555?style=flat-square&logo=googlemaps&logoColor=white)](#)
 
-***I ❤️ Mobile App Development!***
+I'm a CS student at IP University in Delhi and I build mobile apps, mostly with React Native and Expo. Right now I'm interning at Dofin Tech as a mobile dev.
 
-💻 ***Mobile App Developer Intern at Dofin Tech, CS student at IP University, Delhi.***
-
-📱 ***React Native fanatic*** | ⚡ ***Expo shipper*** | 🤖 ***AI tinkerer*** | ☕ ***Coffee-powered***
-
-✍️ ***I take ideas from the first screen to the servers they run on, and I care that they stay reliable, maintainable and genuinely useful.***
+I like owning the whole thing: the app, the backend behind it, and getting it out to real users. Lately I've also been playing around with LLMs and RAG to see where they're actually useful.
 
 ## Currently working on
 
-- 🎙️ **Converse**: live voice rooms (up to 4 people) for speaking practice. Expo app, Fastify backend, Next.js site.
-- ✅ **Actio**: a fast, frictionless task manager, live on Google Play. React Native, Expo, Appwrite, Go.
-- ⚖️ **Vaad AI**: an AI moot court simulator where a live bench questions law students on their case and memorial. Supabase, RAG, LLMs.
+- **Converse** - voice rooms for up to 4 people to practice speaking. Expo app, Fastify backend, Next.js site.
+- **Actio** - a simple todo app, it's on the Play Store. React Native + Appwrite, Go backend.
+- **Vaad AI** - moot court practice for law students. An AI bench asks you questions about your case and grades how you argue.
+
+Some public stuff:
 
 <table>
   <tr>
@@ -30,7 +28,7 @@
   </tr>
 </table>
 
-## My Tech Stack
+## Tech I use
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
